@@ -1,0 +1,1 @@
+ALTER TABLE `tickets` ADD `branchName` varchar(255);
